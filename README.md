@@ -1,8 +1,5 @@
 # Markdown to HTML compiler
 
-![](https://github.com/thomasworth27/markdown-compiler-solutionish/actions/workflows/doctests.yml/badge.svg)&nbsp;
-![](https://github.com/thomasworth27/markdown-compiler-solutionish/actions/workflows/flake8.yml/badge.svg)&nbsp;
-![](https://github.com/thomasworth27/markdown-compiler-solutionish/actions/workflows/command_line.yml/badge.svg)&nbsp;
 
 A simple project for converting markdown files to HTML.
 
